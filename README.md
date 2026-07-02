@@ -24,4 +24,4 @@ O algoritmo foi arquitetado de forma modular em cinco blocos operacionais, proje
 O código utiliza inteiramente bibliotecas gratuitas e de código aberto do ecossistema Python:
 * **SymPy:** Manipulação analítico-simbólica rigorosa.
 * **NumPy:** Processamento numérico e vetorização matricial.
-* **Matplotlib:** Renderização e visualização científica bidimensional.
+* **Matplotlib:** Renderização e visualização bidimensional.
