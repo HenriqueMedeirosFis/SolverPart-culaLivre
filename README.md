@@ -17,7 +17,7 @@ O algoritmo foi arquitetado de forma modular em cinco blocos operacionais, proje
 2. **Inspetor Físico de Normalização:** Varredura epistemológica para determinar se a função pertence ao Espaço de Hilbert $L^2$. Bloqueia estados não quadrado-integráveis (ex: Delta de Dirac).
 3. **Inspetor de Observáveis (Heisenberg):** Cálculo analítico dos valores esperados de posição e momento, validando numericamente a relação de incerteza ($\Delta x \Delta p \ge \hbar/2$).
 4. **Motor de Integração Multicamadas (Fourier):** Motor heurístico de três níveis (Algébrico, Simbólico Nativo e *Fallback* Numérico) para contornar problemas matemáticos complexos e evitar travamentos no cálculo da evolução temporal.
-5. **Saída Gráfica:** Vetorização de alta performance para plotagem da densidade espacial inicial, evolução contínua no tempo e densidade de probabilidade no espaço dos momentos.
+5. **Saída Gráfica:** Vetorização para plotagem da densidade espacial inicial, evolução no tempo e densidade de probabilidade no espaço dos momentos.
 
 ## 🛠️ Tecnologias e Dependências
 
